@@ -1,0 +1,61 @@
+Show_ID,Movie_Title,Movie_Language,Movie_Genre,IMDb_Rating,Days_Since_Release,Lead_Star_Power_Rating,Time_Slot_Category,Exact_Show_Time,Day_Type,Ticket_Price_INR,Total_Shows_Today,Weather_Condition,Colleges_Within_3km,Screen_Capacity,Tickets_Sold
+SHOW_101,GOAT,Tamil,Action,7.8,2,5,Morning,10:30 AM,Holiday,210,6,Clear,5,280,274
+SHOW_102,Kanguva,Tamil,Action,7.2,1,5,Afternoon,02:15 PM,Weekday,150,5,Clear,5,200,145
+SHOW_103,Amaran,Tamil,Biography,8.5,5,4,Evening,06:30 PM,Weekday,190,5,Light Rain,5,280,136
+SHOW_104,Vettaiyan,Tamil,Action,7.5,12,5,Night,10:00 PM,Weekday,230,6,Clear,5,200,146
+SHOW_105,Viduthalai Part 2,Tamil,Crime,8.1,3,4,Morning,10:30 AM,Weekend,190,5,Clear,5,280,213
+SHOW_106,Dragon,Tamil,Action,7.4,8,3,Afternoon,02:15 PM,Weekend,190,3,Clear,5,200,126
+SHOW_107,Stree 2,Hindi,Comedy,7.9,18,4,Evening,06:30 PM,Weekday,210,4,Heavy Rain,5,280,68
+SHOW_108,Deadpool & Wolverine,English,Action,7.8,25,5,Night,10:00 PM,Weekday,190,5,Clear,5,200,113
+SHOW_109,Lucky Baskhar,Telugu,Crime,8.2,10,4,Morning,10:30 AM,Weekday,130,5,Clear,5,280,95
+SHOW_110,Demonte Colony 2,Tamil,Horror,7.1,15,3,Afternoon,02:15 PM,Weekday,150,4,Cloudy,5,200,69
+SHOW_111,Thangalaan,Tamil,Action,7.6,20,4,Evening,06:30 PM,Weekend,190,5,Clear,5,280,217
+SHOW_112,Pushpa 2,Telugu,Action,8.4,4,5,Night,10:00 PM,Weekend,190,5,Clear,5,200,196
+SHOW_113,GOAT,Tamil,Action,7.8,2,5,Morning,10:30 AM,Weekday,130,5,Clear,5,280,216
+SHOW_114,Kanguva,Tamil,Action,7.2,1,5,Afternoon,02:15 PM,Weekday,130,5,Light Rain,5,200,127
+SHOW_115,Amaran,Tamil,Biography,8.5,5,4,Evening,06:30 PM,Holiday,210,5,Clear,5,280,254
+SHOW_116,Vettaiyan,Tamil,Action,7.5,12,5,Night,10:00 PM,Weekday,190,5,Clear,5,200,152
+SHOW_117,Viduthalai Part 2,Tamil,Crime,8.1,3,4,Morning,10:30 AM,Weekday,170,4,Cloudy,5,280,152
+SHOW_118,Dragon,Tamil,Action,7.4,8,3,Afternoon,02:15 PM,Weekend,190,3,Clear,5,200,115
+SHOW_119,Stree 2,Hindi,Comedy,7.9,18,4,Evening,06:30 PM,Weekend,190,5,Clear,5,280,203
+SHOW_120,Deadpool & Wolverine,English,Action,7.8,25,5,Night,10:00 PM,Weekday,190,6,Clear,5,200,119
+SHOW_121,Lucky Baskhar,Telugu,Crime,8.2,10,4,Morning,10:30 AM,Weekday,170,4,Clear,5,280,97
+SHOW_122,Demonte Colony 2,Tamil,Horror,7.1,15,3,Afternoon,02:15 PM,Weekday,130,2,Heavy Rain,5,200,28
+SHOW_123,Thangalaan,Tamil,Action,7.6,20,4,Evening,06:30 PM,Weekday,230,5,Clear,5,280,142
+SHOW_124,Pushpa 2,Telugu,Action,8.4,4,5,Night,10:00 PM,Weekday,210,6,Clear,5,200,169
+SHOW_125,GOAT,Tamil,Action,7.8,2,5,Morning,10:30 AM,Weekend,210,4,Clear,5,280,274
+SHOW_126,Kanguva,Tamil,Action,7.2,1,5,Afternoon,02:15 PM,Weekend,210,5,Clear,5,200,196
+SHOW_127,Amaran,Tamil,Biography,8.5,5,4,Evening,06:30 PM,Weekday,210,6,Clear,5,280,167
+SHOW_128,Vettaiyan,Tamil,Action,7.5,12,5,Night,10:00 PM,Weekday,210,5,Light Rain,5,200,124
+SHOW_129,Viduthalai Part 2,Tamil,Crime,8.1,3,4,Morning,10:30 AM,Weekday,130,5,Clear,5,280,158
+SHOW_130,Dragon,Tamil,Action,7.4,8,3,Afternoon,02:15 PM,Holiday,190,4,Clear,5,200,136
+SHOW_131,Stree 2,Hindi,Comedy,7.9,18,4,Evening,06:30 PM,Weekday,190,6,Cloudy,5,280,138
+SHOW_132,Deadpool & Wolverine,English,Action,7.8,25,5,Night,10:00 PM,Weekday,230,4,Clear,5,200,122
+SHOW_133,Lucky Baskhar,Telugu,Crime,8.2,10,4,Morning,10:30 AM,Weekend,190,4,Clear,5,280,159
+SHOW_134,Demonte Colony 2,Tamil,Horror,7.1,15,3,Afternoon,02:15 PM,Weekend,210,3,Clear,5,200,113
+SHOW_135,Thangalaan,Tamil,Action,7.6,20,4,Evening,06:30 PM,Weekday,230,5,Clear,5,280,154
+SHOW_136,Pushpa 2,Telugu,Action,8.4,4,5,Night,10:00 PM,Weekday,230,6,Clear,5,200,172
+SHOW_137,GOAT,Tamil,Action,7.8,2,5,Morning,10:30 AM,Weekday,150,6,Clear,5,280,206
+SHOW_138,Kanguva,Tamil,Action,7.2,1,5,Afternoon,02:15 PM,Weekday,130,4,Heavy Rain,5,200,103
+SHOW_139,Amaran,Tamil,Biography,8.5,5,4,Evening,06:30 PM,Weekday,230,5,Clear,5,280,176
+SHOW_140,Vettaiyan,Tamil,Action,7.5,12,5,Night,10:00 PM,Weekday,210,6,Clear,5,200,141
+SHOW_141,Viduthalai Part 2,Tamil,Crime,8.1,3,4,Morning,10:30 AM,Weekend,230,4,Clear,5,280,214
+SHOW_142,Dragon,Tamil,Action,7.4,8,3,Afternoon,02:15 PM,Weekend,190,2,Light Rain,5,200,97
+SHOW_143,Stree 2,Hindi,Comedy,7.9,18,4,Evening,06:30 PM,Weekday,210,5,Clear,5,280,158
+SHOW_144,Deadpool & Wolverine,English,Action,7.8,25,5,Night,10:00 PM,Weekday,230,4,Clear,5,200,122
+SHOW_145,Lucky Baskhar,Telugu,Crime,8.2,10,4,Morning,10:30 AM,Holiday,210,5,Clear,5,280,180
+SHOW_146,Demonte Colony 2,Tamil,Horror,7.1,15,3,Afternoon,02:15 PM,Weekday,130,4,Clear,5,200,82
+SHOW_147,Thangalaan,Tamil,Action,7.6,20,4,Evening,06:30 PM,Weekday,230,5,Clear,5,280,146
+SHOW_148,Pushpa 2,Telugu,Action,8.4,4,5,Night,10:00 PM,Weekend,190,4,Clear,5,200,196
+SHOW_149,GOAT,Tamil,Action,7.8,2,5,Morning,10:30 AM,Weekend,190,6,Cloudy,5,280,273
+SHOW_150,Kanguva,Tamil,Action,7.2,1,5,Afternoon,02:15 PM,Weekday,150,4,Clear,5,200,150
+SHOW_151,Amaran,Tamil,Biography,8.5,5,4,Evening,06:30 PM,Weekday,210,6,Clear,5,280,186
+SHOW_152,Vettaiyan,Tamil,Action,7.5,12,5,Night,10:00 PM,Weekday,230,4,Heavy Rain,5,200,93
+SHOW_153,Viduthalai Part 2,Tamil,Crime,8.1,3,4,Morning,10:30 AM,Weekday,170,4,Clear,5,280,147
+SHOW_154,Dragon,Tamil,Action,7.4,8,3,Afternoon,02:15 PM,Weekday,130,2,Clear,5,200,82
+SHOW_155,Stree 2,Hindi,Comedy,7.9,18,4,Evening,06:30 PM,Weekend,230,5,Clear,5,280,206
+SHOW_156,Deadpool & Wolverine,English,Action,7.8,25,5,Night,10:00 PM,Weekend,230,4,Clear,5,200,154
+SHOW_157,Lucky Baskhar,Telugu,Crime,8.2,10,4,Morning,10:30 AM,Weekday,170,4,Light Rain,5,280,71
+SHOW_158,Demonte Colony 2,Tamil,Horror,7.1,15,3,Afternoon,02:15 PM,Weekday,150,3,Clear,5,200,82
+SHOW_159,Thangalaan,Tamil,Action,7.6,20,4,Evening,06:30 PM,Weekday,230,5,Clear,5,280,152
+SHOW_160,Pushpa 2,Telugu,Action,8.4,4,5,Night,10:00 PM,Holiday,190,4,Clear,5,200,196

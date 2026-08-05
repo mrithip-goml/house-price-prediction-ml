@@ -42,10 +42,6 @@ anaconda/
 cleaned_house_prices.csv
 eda_*.png
 
-# Data files (large raw datasets)
-*.csv
-!house-prices-dataset/sample_submission.csv
-
 # OS
 .DS_Store
 Thumbs.db
