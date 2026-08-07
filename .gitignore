@@ -58,6 +58,8 @@ Desktop.ini
 *.log
 logs/
 
+task_5/mlflow.db
+
 # Misc
 .cache/
 .pytest_cache/
